@@ -1,0 +1,15 @@
+{
+  "name": "blood-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "parcel index.html signup.html request.html",
+    "build": "parcel build index.html signup.html request.html"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.12.0"
+  }
+}
